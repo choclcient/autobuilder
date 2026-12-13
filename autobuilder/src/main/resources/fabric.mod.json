@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autobuilder",
+  "version": "${version}",
+  "name": "AutoBuilder",
+  "description": "Layer-by-layer schematic builder with auto-buy, auto-craft and player-join pause.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.autobuilder.AutoBuilderClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
